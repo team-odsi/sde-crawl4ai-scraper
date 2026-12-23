@@ -2,8 +2,6 @@
 
 Seed URL in → same-site documents out. Optional `urls` list for targeted fetches.
 
-> Detailed documentation and workflow diagrams for this v1 scraper are in the [SDE Crawler design notes](https://docs.google.com/document/d/1C-ntJbdYMe-yTp4MVlO7p7jhkqxbqapETMvGOag6zMc/edit?pli=1&tab=t.0).
-
 A generic web crawler for the Science Discovery Engine (SDE). Given a public seed URL, it crawls that site with Crawl4AI (Playwright/Chromium), extracts readable text, and writes JSON documents plus failure logs. Optional upload to Amazon S3.
 
 ```text
